@@ -1,0 +1,24 @@
+linear_data_structures/linked_list.py
+  s_c372eb701fec3c::t_1eecfc90e97a62 1-135
+linear_data_structures/linked_list_test.py
+  s_c372eb701fec3c::t_33188e445c8d52 1-27
+linear_data_structures/06_linked_list.md
+  s_c372eb701fec3c::t_95994aae8ff203 1-28,35-216
+  s_c372eb701fec3c::t_70bda5b3fdbc15 29-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "82d0c5161eaaf7fef243fba2ecb9311f5e89f115",
+  "prompts": {},
+  "sessions": {
+    "s_c372eb701fec3c": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "3d68d16b-9f1f-473b-b2b4-22f32f033850",
+        "model": "gemini-3.5-flash"
+      },
+      "human_author": "c.san <80271352+csanry@users.noreply.github.com>"
+    }
+  }
+}
