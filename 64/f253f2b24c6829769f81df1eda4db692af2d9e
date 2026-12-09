@@ -1,0 +1,19 @@
+create_new_leetcode.py
+  s_5513cd7a86a881::t_b32d8379545aed 1-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "64f253f2b24c6829769f81df1eda4db692af2d9e",
+  "prompts": {},
+  "sessions": {
+    "s_5513cd7a86a881": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "d4f22768-f2fb-4cfa-aaa8-26267068a71b",
+        "model": "gemini-3.5-flash"
+      },
+      "human_author": "c.san <80271352+csanry@users.noreply.github.com>"
+    }
+  }
+}
