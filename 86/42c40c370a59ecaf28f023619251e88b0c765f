@@ -1,0 +1,28 @@
+leetcode/blind75/18_sum_of_two_integers/sum_of_two_integers.py
+  s_5513cd7a86a881::t_a654bfb30c9c59 1-2,10,13,16,19,24-27
+  s_5513cd7a86a881::t_16be475dadd4b3 3-8,11-12,14-15,17-18,21-23
+  s_5513cd7a86a881::t_09883aefb43d62 9
+  s_5513cd7a86a881::t_9173afe01d853a 20
+  s_5513cd7a86a881::t_134bc64dc9d30b 28-29
+leetcode/blind75/18_sum_of_two_integers/README.md
+  s_5513cd7a86a881::t_9ca299035d007e 1-62
+leetcode/blind75/18_sum_of_two_integers/test_sum_of_two_integers.py
+  s_5513cd7a86a881::t_107482672a0b3d 10-30
+  s_5513cd7a86a881::t_fd9231b249ac33 7-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8642c40c370a59ecaf28f023619251e88b0c765f",
+  "prompts": {},
+  "sessions": {
+    "s_5513cd7a86a881": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "d4f22768-f2fb-4cfa-aaa8-26267068a71b",
+        "model": "gemini-3.5-flash"
+      },
+      "human_author": "c.san <80271352+csanry@users.noreply.github.com>"
+    }
+  }
+}
