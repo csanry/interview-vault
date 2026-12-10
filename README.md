@@ -177,6 +177,8 @@ Structured solutions, explanations, and pytest suites located in [`leetcode/blin
 | 15 | **Climbing Stairs** | Dynamic Programming | [README.md](./leetcode/blind75/15_climbing_stairs/README.md) | [climbing_stairs.py](./leetcode/blind75/15_climbing_stairs/climbing_stairs.py) | [test_climbing_stairs.py](./leetcode/blind75/15_climbing_stairs/test_climbing_stairs.py) |
 | 16 | **Coin Change** | Dynamic Programming / BFS | [README.md](./leetcode/blind75/16_coin_change/README.md) | [coin_change.py](./leetcode/blind75/16_coin_change/coin_change.py) | [test_coin_change.py](./leetcode/blind75/16_coin_change/test_coin_change.py) |
 | 17 | **Longest Increasing Subsequence** | Dynamic Programming | [README.md](./leetcode/blind75/17_longest_increasing_subsequence/README.md) | [longest_increasing_subsequence.py](./leetcode/blind75/17_longest_increasing_subsequence/longest_increasing_subsequence.py) | [test_longest_increasing_subsequence.py](./leetcode/blind75/17_longest_increasing_subsequence/test_longest_increasing_subsequence.py) |
+| 18 | **Sum of Two Integers** | Bit Manipulation | [README.md](./leetcode/blind75/18_sum_of_two_integers/README.md) | [sum_of_two_integers.py](./leetcode/blind75/18_sum_of_two_integers/sum_of_two_integers.py) | [test_sum_of_two_integers.py](./leetcode/blind75/18_sum_of_two_integers/test_sum_of_two_integers.py) |
+| 19 | **Longest Common Subsequence** | Dynamic Programming | [README.md](./leetcode/blind75/19_longest_common_subsequence/README.md) | [longest_common_subsequence.py](./leetcode/blind75/19_longest_common_subsequence/longest_common_subsequence.py) | [test_longest_common_subsequence.py](./leetcode/blind75/19_longest_common_subsequence/test_longest_common_subsequence.py) |
 
 ---
 
