@@ -1,0 +1,20 @@
+README.md
+  s_5513cd7a86a881::t_689bf5e7bfa9e7 181
+  s_5513cd7a86a881::t_afa9200d83cd6d 180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ea1c4da4b9d52847ca447be7c64390a7742a178a",
+  "prompts": {},
+  "sessions": {
+    "s_5513cd7a86a881": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "d4f22768-f2fb-4cfa-aaa8-26267068a71b",
+        "model": "gemini-3.5-flash"
+      },
+      "human_author": "c.san <80271352+csanry@users.noreply.github.com>"
+    }
+  }
+}
